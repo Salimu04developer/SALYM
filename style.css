@@ -1,0 +1,37 @@
+ * { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: "Poppins", sans-serif;
+  background: #8d877d;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+}
+
+.card {
+  width: 92%;
+  max-width: 1100px;
+  background: #fffaf3;
+  border-radius: 24px;
+  overflow: hidden;
+  position: relative;
+}
+ .nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+}
+.links { display: flex; gap: 32px; list-style: none; }
+.links a { color: #111; text-decoration: none; font-size: 14px; font-weight: 500; }
+ .btn {
+  background: #ffa90a;
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  text-decoration: none;
+  box-shadow: 0 4px 10px rgba(255,169,10,.35);
+}
+p {
+  font-size: 25px;
+}
